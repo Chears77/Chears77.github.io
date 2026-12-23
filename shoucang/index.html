@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>屏间识慧 · 二〇二六收藏汇编 · 第二版</title>
+<title>屏间识慧 · 二〇二六收藏汇编</title>
 <style>
 :root{
   --paper:#f6f2e9; --paper-2:#fcfaf4; --paper-3:#efe9dc;
@@ -96,21 +96,21 @@ a{color:inherit;text-decoration:none}
 
 /* 封面 */
 .cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;
-  padding:90px 56px 70px;text-align:center}
+  padding:70px 56px 96px;text-align:center}
 .cover:before{content:"";position:absolute;inset:34px;border:1px solid var(--line);pointer-events:none}
 .cover:after{content:"";position:absolute;inset:40px;border:1px solid rgba(169,128,66,.25);pointer-events:none}
-.cover-slogan{text-align:left;font-family:var(--kai);font-size:15px;letter-spacing:.12em;color:var(--ink-2);margin-bottom:70px}
+.cover-slogan{text-align:left;font-family:var(--kai);font-size:15px;letter-spacing:.12em;color:var(--ink-2);margin-bottom:54px}
 .cover-title{font-size:clamp(56px,9vw,86px);font-weight:700;letter-spacing:.18em;margin:0 0 18px .18em;
   color:var(--ink);line-height:1.2;text-shadow:0 2px 0 rgba(255,255,255,.4)}
 html.dark .cover-title{text-shadow:none}
 .cover-sub{font-family:var(--kai);font-size:19px;letter-spacing:.24em;color:var(--ink-2)}
-.cover-rule{width:56px;height:2px;background:var(--cinnabar);margin:48px auto}
+.cover-rule{width:56px;height:2px;background:var(--cinnabar);margin:38px auto}
 .cover-motto{font-family:var(--kai);font-size:18px;letter-spacing:.14em;color:var(--ink-2)}
-.cover-stats{font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:var(--ink-3);margin-top:30px}
+.cover-stats{font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:var(--ink-3);margin-top:28px}
 .cover-seal{position:absolute;right:74px;bottom:76px;width:56px;height:56px;border:2px solid var(--cinnabar);
   color:var(--cinnabar);font-family:var(--kai);font-size:13px;line-height:1.35;display:flex;align-items:center;
   justify-content:center;letter-spacing:.06em;border-radius:3px;transform:rotate(-4deg);opacity:.85}
-.cover-year{position:absolute;left:0;right:0;bottom:76px;font-family:var(--kai);font-size:16px;letter-spacing:.22em;color:var(--ink-2)}
+.cover-year{position:static;margin-top:56px;font-family:var(--kai);font-size:16px;letter-spacing:.22em;color:var(--ink-2)}
 
 /* 目录页 */
 .toc-page{padding:96px 0 80px;border-top:1px solid var(--line)}
@@ -225,7 +225,7 @@ a{overflow-wrap:anywhere}
   .cover-motto{font-size:15px}
   .cover-stats{font-size:11px;margin-top:22px}
   .cover-seal{right:28px;bottom:66px;width:44px;height:44px;font-size:10px}
-  .cover-year{bottom:66px;font-size:12px;letter-spacing:.14em}
+  .cover-year{position:static;margin-top:36px;font-size:12px;letter-spacing:.14em}
   .toc-page{padding:52px 0 40px}
   .toc-title{font-size:25px;letter-spacing:.3em;margin-bottom:4px}
   .toc-sub{font-size:12px;margin-bottom:34px}
@@ -289,7 +289,7 @@ a{overflow-wrap:anywhere}
 <aside id="sidebar">
   <div class="side-brand">
     <h1><a href="#top" id="brandHome" title="回到首页">屏间识慧</a></h1>
-    <div class="sub">二〇二六年 · 收藏汇编 · 第二版</div>
+    <div class="sub">二〇二六年 · 收藏汇编</div>
   </div>
   <div class="side-tools">
     <input id="search" type="search" placeholder="搜索篇名、作者…" autocomplete="off">
@@ -310,7 +310,7 @@ a{overflow-wrap:anywhere}
       <div class="cover-sub">——线上见闻·收藏汇编——</div>
       <div class="cover-rule"></div>
       <div class="cover-motto">收藏不等于拥有，搬运不等于消化</div>
-      <div class="cover-stats">二〇二六年 · 65 篇原文 · 39 条金句 · 第二版</div>
+      <div class="cover-stats">二〇二六年 · 65 篇原文 · 39 条金句</div>
       <div class="cover-seal">私人<br>撷藏</div>
       <div class="cover-year">二〇二六年 私人撷藏</div>
     </section>
